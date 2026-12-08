@@ -1,0 +1,9 @@
+theme: minima
+title: "HUGcsm 的学习笔记"
+description: "记录 GitHub、Markdown 与 GitHub Pages 的学习过程。"
+author: HUGcsm
+lang: zh-CN
+timezone: Asia/Shanghai
+url: "https://hugcsm.github.io"
+baseurl: "/skills-github-pages"
+show_excerpts: true
